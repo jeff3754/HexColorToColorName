@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "hex-color-to-color-name"
-version = "2.0.10"
+version = "2.0.11"
 description = "Converts Hex Codes to Color Names"
 readme = "README.md"
 license = { text = "ISC" }

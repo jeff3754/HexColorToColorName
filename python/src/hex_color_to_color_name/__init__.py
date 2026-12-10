@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from ._color_names import COLOR_NAMES
 
 __all__ = ["ColorPacket", "get_color_name", "get_color_packet"]
-__version__ = "2.0.10"
+__version__ = "2.0.11"
 
 _HEX_RE = re.compile(r"^(?:[0-9A-F]{3}|[0-9A-F]{4}|[0-9A-F]{6})$")
 
