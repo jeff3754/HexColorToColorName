@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hex-color-to-color-name"
+version = "2.0.11"
+description = "Converts Hex Codes to Color Names"
+readme = "README.md"
+license = { text = "ISC" }
+authors = [{ name = "Jefferin Joseph" }]
+requires-python = ">=3.10"
+keywords = ["HexColor", "HexCode", "ColorName"]
+
+[project.urls]
+Homepage = "https://github.com/jeff3754/HexColorToColorName"
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hex_color_to_color_name"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+# Generated colour table; kept as generated, checked by the drift script.
+exclude = ["src/hex_color_to_color_name/_color_names.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
